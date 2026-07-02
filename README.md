@@ -78,7 +78,7 @@ kubectl get nodes
 Application URL:
 
 ```
-http://localhost:8081
+[http://localhost:8081](https://23-bce-0246-dev-ops-project.vercel.app/)
 ```
 
 ## GitHub Repository
